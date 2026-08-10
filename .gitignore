@@ -1,0 +1,21 @@
+# original coursework export folders (kept locally, not part of the public repo)
+/Asgn 2/
+/Asgn3/
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# data / model artifacts
+data/
+output/
+*.pt
+*.pth
+*.ckpt
+
+# archives
+*.zip
